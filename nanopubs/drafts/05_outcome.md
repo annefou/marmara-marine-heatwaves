@@ -2,6 +2,10 @@
 
 Numbers read from `results/mhw_trends.csv`, `results/claims.json`, `results/reference_check.json` and `results/cells.json` (2026-10-24).
 
+> **What the headline number was computed on** (not published): the committed file with one row per date, site or record, or `none` and why. `pixi run build-chain-draft` stops without it.
+
+<!-- sample: none — daily gridded sea surface temperature, every day 1982–2025; the headline trend uses 1982–2021 -->
+
 ## Field-by-field draft
 
 <!-- field: outcome -->
